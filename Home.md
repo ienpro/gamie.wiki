@@ -7,8 +7,9 @@
 * 각각 Github에 계정 만들고 ienrpo가 초대
 * 위 '사람들' 부분 완성(이메일 등)
 * 설치
-    * [Python](https://www.python.org/)
-    * Eclipse, [PyDev](http://www.pydev.org/)
+    1. [Python](https://www.python.org/)
+    1. Eclipse
+    1. [PyDev](http://www.pydev.org/) (Eclipse에서 Python을 쓰기 위해)
 
 ### Study
 * [[Python 공부 시작]]
