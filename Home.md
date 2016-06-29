@@ -1,1 +1,4 @@
-Welcome to the start wiki!
+### 사람들
+* 송현호(동아리장) shh03090@gmail.com
+* 강병민(총무)
+* 홍정민
