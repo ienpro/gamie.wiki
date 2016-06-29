@@ -6,6 +6,9 @@
 ### 바로 할 일
 * 각각 Github에 계정 만들고 ienrpo가 초대
 * 위 '사람들' 부분 완성(이메일 등)
+* 설치
+    * [Python](https://www.python.org/)
+    * Eclipse
 
 ### Study
 * [[Python 공부 시작]]
