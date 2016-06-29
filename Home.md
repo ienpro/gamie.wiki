@@ -14,4 +14,5 @@
 * [[Python 공부 시작]]
 
 ### 참고
+* Markdown (wiki 언어)
 * [Google Developers Python Course](https://www.youtube.com/playlist?list=PLfZeRfzhgQzTMgwFVezQbnpc1ck0I6CQl)
