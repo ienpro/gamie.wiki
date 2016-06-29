@@ -8,8 +8,8 @@
 * 위 '사람들' 부분 완성(이메일 등)
 * 설치
     1. [Python](https://www.python.org/)
-    1. Eclipse
-    1. [PyDev](http://www.pydev.org/) 설치 (Eclipse에서 Python을 쓰기 위해)
+    1. ~~Eclipse~~
+    1. ~~[PyDev](http://www.pydev.org/) 설치 (Eclipse에서 Python을 쓰기 위해)~~
         * Eclipse menu에서 Help--Install New Software
         * Add button 누르고
 
