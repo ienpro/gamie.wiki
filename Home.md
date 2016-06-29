@@ -8,7 +8,7 @@
 * 위 '사람들' 부분 완성(이메일 등)
 * 설치
     * [Python](https://www.python.org/)
-    * Eclipse
+    * Eclipse, [PyDev](http://www.pydev.org/)
 
 ### Study
 * [[Python 공부 시작]]
