@@ -7,7 +7,7 @@
 * 각각 Github에 계정 만들고 ienrpo가 초대
 * 위 '사람들' 부분 완성(이메일 등)
 * 설치
-    1. [Python](https://www.python.org/)
+    1. [Python](https://www.python.org/): 3.x 버전 설치(2.x 아님)
     1. ~~Eclipse~~
     1. ~~[PyDev](http://www.pydev.org/) 설치 (Eclipse에서 Python을 쓰기 위해)~~
         * Eclipse menu에서 Help--Install New Software
@@ -15,6 +15,9 @@
 
 ### Study
 * [[Python 공부 시작]]
+
+### Game
+* 매 주 모임에서 게임 하나(인디건 아니건) 5분 가량 소개
 
 ### 참고
 * Markdown (wiki 언어)
