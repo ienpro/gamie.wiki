@@ -2,6 +2,7 @@
 * 송현호(동아리장) shh03090@gmail.com
 * 강병민(총무) lkjhg1001@naver.com
 * 홍정민 hjm215@naver.com
+* 사공진 jinsagong@naver.com
 
 ### 바로 할 일
 * 각각 Github에 계정 만들고 ienrpo가 초대
