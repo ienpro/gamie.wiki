@@ -3,7 +3,7 @@
 * 강병민(총무) lkjhg1001@naver.com
 * 홍정민 hjm215@naver.com
 * 사공진 jinsagong@naver.com
-
+* 이정민 dlwjdals6424@naver.com
 ### 바로 할 일
 * 각각 Github에 계정 만들고 ienrpo가 초대
 * 위 '사람들' 부분 완성(이메일 등)
