@@ -16,6 +16,8 @@
         * Eclipse menu에서 Help--Install New Software
         * Add button 누르고
 
+### [[회의록|시작 회의록]]
+
 ### Study
 * [[Python 공부 시작]]
 
