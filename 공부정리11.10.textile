@@ -67,5 +67,7 @@ while R_me < 3 and R_com < 3:
     R_com += r_com
     
     print('Com:', X1[b], end='  ')
+
     print('You win!' if r_me else ('You lose!' if r_com else ''), end='  ')
+
     print('%s:%s' % (R_me, R_com))
